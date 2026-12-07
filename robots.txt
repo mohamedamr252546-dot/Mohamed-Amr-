@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedamr252546-dot.github.io/Mohamed-Amr/sitemap.xml
